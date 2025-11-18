@@ -1,0 +1,1 @@
+This sepc_Check program will tell wheather a perticular software will run on you system or not by fetching your system and CPU specs and compare it with minimum requirements of that perticular software
